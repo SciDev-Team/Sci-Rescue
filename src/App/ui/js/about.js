@@ -13,6 +13,8 @@ export async function lookForUpdate() {
   if (app.update.newer) drawBar();
 }
 
+const plainNotes = text => text.split(/^###? /m)[0].replace(/\*\*|`/g, '').replace(/^[-*] /gm, '• ').trim();
+
 function updates() {
   const box = h('section.updates', { 'aria-live': 'polite' });
   const show = (message, ...rest) => box.replaceChildren(h('h3', null, t('updates')), h('p', null, message), ...rest, h('label.tickbox', null,
@@ -29,7 +31,7 @@ function updates() {
     const u = app.update;
     if (!u) return show(t('updateIdle'), checkButton());
     if (!u.newer) return show(t('updateLatest'), checkButton());
-    show(t('updateFound', { v: u.version, size: size(u.size) }), u.notes ? h('div.updates__notes', { dir: 'auto', tabIndex: 0 }, u.notes.trim()) : '', h('p.dim.small', null, t('updateWarn', { d: u.drive })),
+    show(t('updateFound', { v: u.version, size: size(u.size) }), u.notes ? h('div.updates__notes', { dir: 'auto', tabIndex: 0 }, plainNotes(u.notes)) : '', h('p.dim.small', null, t('updateWarn', { d: u.drive })),
       u.ready ? h('button.go.go--small', { onclick: install }, t('updateInstall')) : h('button.plain', { onclick: go('releases') }, t('updateGet')));
   };
   const install = async () => {
