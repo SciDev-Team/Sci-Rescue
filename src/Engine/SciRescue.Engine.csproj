@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>SciRescue.Engine</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="SciRescue.Tests" />
+    <InternalsVisibleTo Include="SciRescue" />
+  </ItemGroup>
+</Project>
