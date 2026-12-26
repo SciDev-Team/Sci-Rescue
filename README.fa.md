@@ -73,6 +73,12 @@ dotnet run --project tests/Tests -c Release
 
 پیشرفت اسکن‌ها در `%LOCALAPPDATA%\SciDev\Sci Rescue` ذخیره می‌شود.
 
+## یک قهوه مهمان ما
+
+Sci Rescue رایگان است و رایگان می‌ماند. اگر فایل‌هایتان را برگرداند، می‌توانید با USDT، لایت‌کوین یا بیت‌کوین یک قهوه مهمانمان کنید. حساب کاربری لازم نیست.
+
+<a href="https://scidev.dev/coffee/"><img src="assets/buy-me-a-coffee.png" width="201" alt="Buy me a coffee"></a>
+
 ## سازنده‌ها
 
 ساخته‌ی [ابراهیم](https://github.com/ebrahimhaghighat77) و [تیم SciDev](https://github.com/SciDev-Team). [SciDev.dev](https://scidev.dev)، [SciDev.ir](https://scidev.ir)، [تلگرام](https://t.me/SciDevTeam)

@@ -87,6 +87,12 @@ The full test run needs sample files. `tests/Tests/corpus.py` makes them (with P
 
 The app contacts GitHub to see if there's a new version, and nothing else. You can turn that off in **About us**. An update is downloaded only when you ask for it, and its checksum is verified before it's used. Your files and scans stay on your computer.
 
+## Buy me a coffee
+
+Sci Rescue is free, and it stays free. If it got your files back, you can say thanks with a coffee in USDT, Litecoin or Bitcoin. No account needed.
+
+<a href="https://scidev.dev/coffee/"><img src="assets/buy-me-a-coffee.png" width="201" alt="Buy me a coffee"></a>
+
 ## Who made it
 
 [Ebrahim](https://github.com/ebrahimhaghighat77) and the [SciDev Team](https://github.com/SciDev-Team). Find us at [SciDev.dev](https://scidev.dev), [SciDev.ir](https://scidev.ir) and on [Telegram](https://t.me/SciDevTeam).
