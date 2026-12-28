@@ -6,6 +6,8 @@
 
 **Recovers files from drives that were wiped, formatted or are failing.**
 
+[![Latest release](https://img.shields.io/github/v/release/SciDev-Team/Sci-Rescue)](https://github.com/SciDev-Team/Sci-Rescue/releases/latest) [![Downloads](https://img.shields.io/github/downloads/SciDev-Team/Sci-Rescue/total)](https://github.com/SciDev-Team/Sci-Rescue/releases)
+
 [Download for Windows](https://github.com/SciDev-Team/Sci-Rescue/releases/latest/download/SciRescue.exe) · [All releases](https://github.com/SciDev-Team/Sci-Rescue/releases) · [فارسی](README.fa.md)
 
 ![Scan results](docs/results.png)
