@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+[![Latest release](https://img.shields.io/github/v/release/SciDev-Team/Sci-Rescue)](https://github.com/SciDev-Team/Sci-Rescue/releases/latest) [![Downloads](https://img.shields.io/github/downloads/SciDev-Team/Sci-Rescue/total)](https://github.com/SciDev-Team/Sci-Rescue/releases)
+
 اپ ویندوز برای بازیابی فایل از درایوی که پاک، فرمت یا خراب شده. فارسی و انگلیسی، ظاهر تیره و روشن.
 
 **درایو مبدأ فقط خوانده می‌شود.** اپ هیچ‌وقت چیزی روی آن نمی‌نویسد و اجازه‌ی ذخیره روی همان درایو را هم نمی‌دهد.
